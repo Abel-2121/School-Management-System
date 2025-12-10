@@ -46,7 +46,7 @@ async function main() {
     { name: "Physics" },
     { name: "Chemistry" },
     { name: "Biology" },
-    { name: "Computer Science" },
+    { name: "ICT" },
     { name: "Art" },
   ];
 
